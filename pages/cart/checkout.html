@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="../../assets/bootstrap-5.3.0-alpha3-dist/css/bootstrap.min.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet" />
+    <link rel="stylesheet" href="../../assets/css/index.css" />
+
+    <!-- font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@100..900&display=swap" rel="stylesheet">
+    <!-- end-font -->
+    <title>THANH TOÁN HÓA ĐƠN</title>
+</head>
+
+<body>
+    <div class="container py-4">
+        <div class="row">
+            <div class="col-lg-8 col-md-8 col-sm-12">
+                <div class="row">
+                    <div class="col-12 d-flex justify-content-center align-items-center mb-3">
+                        <!-- logo -->
+                        <a class="logo" href="../../index.html" title="STYDU Store">
+                            <div class="d-flex">
+                                <span class="sty">STY</span>
+                                <span class="du">DU</span>
+                            </div>
+                        </a>
+                        <!-- end-logo -->
+                    </div>
+                    <!-- Thông tin nhận hàng -->
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <div class="row g-3">
+                            <!-- Tiêu đề + Đăng xuất -->
+                            <div class="col-12 d-flex justify-content-between align-items-center">
+                                <h5 class="fw-bold">Thông tin nhận hàng</h5>
+                                <a href="../account/account.html" class="text-decoration-none fw-bold text-primary">
+                                    <i class="bi bi-box-arrow-right fw-bold fs-5" title="Đăng xuất"></i> Đăng xuất
+                                </a>
+                            </div>
+
+                            <!-- Chọn địa chỉ đã lưu -->
+                            <div class="col-md-12">
+                                <label class="mb-2" for="mb-2 diaChiNhan">Địa chỉ nhận hàng</label>
+                                <select id="diaChiNhan" class="form-select">
+                                    <option selected value="1">01-11-03 Dương Thế HTX, GFXDHGFN, Phường Long Tuyền
+                                    </option>
+                                    <option value="2">02-15-07 Nguyễn Văn Cừ, Quận Ninh Kiều, Cần Thơ</option>
+                                    <option value="3">03-08-22 Lê Lợi, Quận Bình Thủy, Cần Thơ</option>
+                                </select>
+                            </div>
+
+                            <!-- Thông tin cá nhân -->
+                            <div class="col-md-12">
+                                <label class="mb-2" for="mb-2 email">Email</label>
+                                <input type="email" id="email" class="form-control" placeholder="Email"
+                                    value="duongthengoc01112003@gmail.com" disabled>
+                            </div>
+
+                            <div class="col-md-12">
+                                <label class="mb-2" for="mb-2 hoTen">Họ và tên</label>
+                                <input type="text" id="hoTen" class="form-control" placeholder="Họ và tên"
+                                    value="01-11-03 Dương Thế htx">
+                            </div>
+
+                            <!-- Số điện thoại + Quốc kỳ -->
+                            <div class="col-md-12">
+                                <label class="mb-2" for="soDienThoai" class="form-label">Số điện thoại</label>
+                                <div class="input-group">
+                                    <!-- Select quốc gia -->
+                                    <select id="countrySelect" class="form-select" style="max-width: 200px;">
+                                        <option selected disabled>Chọn quốc gia</option>
+                                    </select>
+                            
+                                    <!-- Mã quốc gia -->
+                                    <span class="input-group-text" id="countryCode">+84</span>
+                            
+                                    <!-- Nhập số -->
+                                    <input type="text" id="soDienThoai" class="form-control" placeholder="Số điện thoại">
+                            
+                                    <!-- Cờ -->
+                                    <span class="input-group-text">
+                                        <img id="flagIcon" src="https://flagcdn.com/w40/vn.png" height="20" width="30" alt="Flag" title="Việt Nam">
+                                    </span>
+                                </div>
+                            </div>
+
+                            <!-- Địa chỉ bổ sung -->
+                            <div class="col-md-12">
+                                <label class="mb-2" for="mb-2 diaChiPhu">Địa chỉ (tùy chọn)</label>
+                                <input type="text" id="diaChiPhu" class="form-control" placeholder="Địa chỉ (tùy chọn)"
+                                    value="gfxdhgfn">
+                            </div>
+
+                            <!-- Tỉnh / Huyện / Phường -->
+                            <div class="col-12 mb-3">
+                                <div class="row">
+                                    <div class="col-4">
+                                        <label class="ms-1 mb-2" for="city">Tỉnh/TP</label>
+                                        <select name="city" id="city" class="form-select py-2">
+                                            <option value="">Chọn tỉnh/thành phố</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-4">
+                                        <label class="ms-1 mb-2" for="district">Quận/Huyện</label>
+                                        <select name="district" id="district" class="form-select py-2">
+                                            <option value="">Chọn quận/huyện</option>
+                                        </select>
+                                    </div>
+                                    <div class="col-4">
+                                        <label class="ms-1 mb-2" for="ward">Phường/Xã</label>
+                                        <select name="ward" id="ward" class="form-select py-2">
+                                            <option value="">Chọn phường/xã</option>
+                                        </select>
+                                    </div>
+                                </div>
+                            </div>
+
+                        </div>
+                    </div>
+
+                    <!-- Vận chuyển -->
+                    <div class="col-lg-6 col-md-6 col-sm-12">
+                        <div class="row g-3">
+                            <div class="col-12 text-start align-items-center">
+                                <h5 class="fw-bold">Vận chuyển</h5>
+                            </div>
+                            
+                            <div class="form-check mb-3 py-3 px-5 rounded-2" style="border: 1px solid rgb(175, 173, 173);">
+                                <input class="form-check-input fs-4" type="radio" name="delivery" id="homeDelivery" checked style="margin-top: 0!important;">
+                                <label class="form-check-label d-flex justify-content-between" style="cursor: pointer;" for="homeDelivery">
+                                    <span class="d-flex align-items-center">Giao hàng tận nơi</span>
+                                    <span class="fw-semibold text-muted">40.000₫</span>
+                                </label>
+                            </div>
+    
+                            <div class="col-12 text-start align-items-center">
+                                <h5 class="fw-bold">Thanh toán</h5>
+                            </div>
+                            
+                            <div class="form-check mb-3 py-3 px-5 rounded-2" style="border: 1px solid gray;">
+                                <input class="form-check-input fs-4" type="radio" name="payment" id="bankTransfer" style="margin-top: 0!important;" required>
+                                <label class="form-check-label d-flex justify-content-between" style="cursor: pointer;" for="bankTransfer">
+                                    <span class="d-flex align-items-center">Chuyển khoản</span>
+                                    <span><i class="bi bi-cash-stack fs-5 text-primary"></i></span>
+                                </label>
+                            </div>
+                            
+                            <div class="form-check mb-3 py-3 px-5 rounded-2" style="border: 1px solid gray;">
+                                <input class="form-check-input fs-4" type="radio" name="payment" id="cash" style="margin-top: 0!important;" required>
+                                <label class="form-check-label d-flex justify-content-between" style="cursor: pointer;" for="cash">
+                                    <span class="d-flex align-items-center">Tiền mặt (Cash)</span>
+                                    <span><i class="bi bi-wallet2 fs-5 text-primary"></i></span>
+                                </label>
+                            </div>
+                            
+                            <!-- Ghi chú -->
+                            <div class="col-md-12 p-0">
+                                <label class="mb-2" for="mb-2 ghiChu">Ghi chú (tùy chọn)</label>
+                                <textarea id="ghiChu" style="resize: none;" class="form-control" rows="5" placeholder="Ghi chú (tùy chọn)"></textarea>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Thanh toán + Đơn hàng -->
+            <div class="col-lg-4 col-md-4 col-sm-12">
+                <div class="row g-3">
+                    <div class="col-12 text-start align-items-center">
+                        <h5 class="fw-bold">Đơn hàng (4 sản phẩm)</h5>
+                    </div>
+                    <hr>
+                    <div class="border rounded p-3 bg-light" style="max-height: 300px; overflow-y: auto;">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <div class="d-flex align-items-center position-relative">
+                                <img src="../../assets/images/products/Harry-Potter-va-hoang-tu-lai-Tap-6-2022.webp" width="75" alt="Harry-Potter-va-hoang-tu-lai-Tap-6-2022" title="Harry-Potter-va-hoang-tu-lai-Tap-6-2022">
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                            </div>
+                            <span>Harry-Potter-va-hoang-tu-lai-Tap-6-2022</span>
+                            <span>630.000₫</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center position-relative">
+                                <img src="../../assets/images/products/Harry-Potter-va-hoang-tu-lai-Tap-6-2022.webp" width="75" alt="Harry-Potter-va-hoang-tu-lai-Tap-6-2022" title="Harry-Potter-va-hoang-tu-lai-Tap-6-2022">
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                            </div>
+                            <span>Harry-Potter-va-hoang-tu-lai-Tap-6-2022</span>
+                            <span>278.000₫</span>
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-between align-items-center">
+                            <div class="d-flex align-items-center position-relative">
+                                <img src="../../assets/images/products/Harry-Potter-va-hoang-tu-lai-Tap-6-2022.webp" width="75" alt="Harry-Potter-va-hoang-tu-lai-Tap-6-2022" title="Harry-Potter-va-hoang-tu-lai-Tap-6-2022">
+                                <span class="position-absolute top-0 start-100 translate-middle badge rounded-pill bg-danger">2</span>
+                            </div>
+                            <span>Harry-Potter-va-hoang-tu-lai-Tap-6-2022</span>
+                            <span>278.000₫</span>
+                        </div>
+                    </div>
+
+                    <div class="input-group p-0">
+                        <input type="text" class="form-control" placeholder="Nhập mã giảm giá" require>
+                        <button class="btn btn-outline-primary">Áp dụng</button>
+                    </div>
+
+                    <ul class="list-group mb-2 pe-0">
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Tạm tính</span>
+                            <strong>908.000₫</strong>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span>Phí vận chuyển</span>
+                            <strong>40.000₫</strong>
+                        </li>
+                        <li class="list-group-item d-flex justify-content-between">
+                            <span class="fw-bold">Tổng cộng</span>
+                            <span class="fw-bold text-primary">948.000₫</span>
+                        </li>
+                    </ul>
+
+                    <div class="d-flex justify-content-between align-items-center">
+                        <a href="cart.html" class="text-decoration-none">&lt; Quay về giỏ hàng</a>
+                        <button class="btn btn-primary fw-bold px-5">ĐẶT HÀNG</button>
+                    </div>
+                </div>                
+            </div>
+        </div>
+    </div>
+    
+    <script src="../../assets/bootstrap-5.3.0-alpha3-dist/js/bootstrap.bundle.min.js"></script>
+    <!-- load dữ liệu các tỉnh thành thông qua API -->
+    <script src="../../assets/js/address.js"></script>
+    <!-- load dữ liệu cờ + sdt các nước -->
+    <script src="../../assets/js/country-phone.js"></script>
+</body>
+
+</html>
